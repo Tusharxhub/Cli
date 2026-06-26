@@ -1,0 +1,19 @@
+{
+  "name": "tushardevx01",
+  "version": "1.0.0",
+  "description": "Production-quality portfolio CLI for Tushar DevX01",
+  "type": "module",
+  "bin": {
+    "tushardevx01": "./bin/index.js"
+  },
+  "scripts": {
+    "start": "node ./bin/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.8.4",
+    "chalk": "^5.4.1",
+    "commander": "^12.1.0",
+    "inquirer": "^12.6.0",
+    "ora": "^8.2.0"
+  }
+}
